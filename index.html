@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lumina | Generative Mint</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">LUMINA</div>
+        <button id="wallet-btn" class="nav-wallet">Connect</button>
+    </nav>
+
+    <main class="mint-section">
+        <div class="art-preview">
+            <div class="glow-box">
+                <img src="https://via.placeholder.com/600x600/0a0a0a/purple?text=PREVIEW+LUMINA" id="nft-preview">
+            </div>
+        </div>
+
+        <div class="mint-details">
+            <span class="status-badge">Minting Live</span>
+            <h1>Lumina Collection</h1>
+            <p>5,555 algorithmically generated artifacts living on the Ethereum blockchain.</p>
+            
+            <div class="mint-stats">
+                <div><span>Supply</span><p>2,140 / 5,555</p></div>
+                <div><span>Price</span><p>0.05 ETH</p></div>
+            </div>
+
+            <div class="mint-control">
+                <div class="qty-selector">
+                    <button id="minus">-</button>
+                    <span id="qty">1</span>
+                    <button id="plus">+</button>
+                </div>
+                <button id="mint-btn" class="mint-action">MINT NOW</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.ethers.io/lib/ethers-5.2.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
